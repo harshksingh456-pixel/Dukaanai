@@ -2,9 +2,25 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/:path*",
-      "has": [{ "type": "host", "value": "dukaanai-livid.vercel.app" }],
-      "destination": "https://dukaanai.live/:path*",
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "dukaanai-livid.vercel.app"
+        }
+      ],
+      "destination": "https://dukaanai.live/",
+      "permanent": false
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "dukaanai-livid.vercel.app"
+        }
+      ],
+      "destination": "https://dukaanai.live/:path+",
       "permanent": false
     }
   ]

@@ -52,6 +52,7 @@ Every publish so far, oldest first. Times are India time (IST).
 | 5 | 1 Jan 2027, 13:48 | Contact form sends by email, [`3d955ca`](https://github.com/harshksingh456-pixel/Dukaanai/commit/3d955ca) | Copied from GitHub by a workaround | Live, later replaced |
 | 6 | 1 Jan 2027, 14:00 | Test after Vercel got GitHub access, [`56be7a0`](https://github.com/harshksingh456-pixel/Dukaanai/commit/56be7a0) | GitHub | Worked as a private test, never public |
 | 7 | 1 Jan 2027, 14:00 | README note, [`d3b2550`](https://github.com/harshksingh456-pixel/Dukaanai/commit/d3b2550) | GitHub | Live, later replaced |
-| 8 | 1 Jan 2027, 22:40 | The old address forwards to dukaanai.live | GitHub | Live |
+| 8 | 1 Jan 2027, 22:37 | The old address forwards to dukaanai.live, but its home page did not | GitHub | Live, later replaced |
+| 9 | 1 Jan 2027, 22:38 | The old home page forwards too | GitHub | Live |
 
 Newer publishes are listed in [Vercel](https://vercel.com/celestial-engine/dukaanai/deployments) (owner only), and every code change is in the [commit history](https://github.com/harshksingh456-pixel/Dukaanai/commits/main).
