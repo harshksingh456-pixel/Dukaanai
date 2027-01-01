@@ -11,7 +11,8 @@ flowchart LR
 
 - **GitHub** keeps the code and every past version. `main` is the version meant for the public.
 - **Vercel** copies `main` and serves it to visitors. There is no build step, so publishing takes a few seconds.
-- **GoDaddy** is where the domain dukaanai.live is registered. It has to point to Vercel before the domain shows this site.
+- **GoDaddy** is where the domain dukaanai.live is registered and renewed. Its nameservers point to Vercel, so DNS records are managed in Vercel.
+- **Addresses:** https://dukaanai.live is the main one. www.dukaanai.live and the old dukaanai-livid.vercel.app both forward to it. The old one is printed as a QR code in the PDF deck, so keep its forward in `vercel.json`.
 
 ## Is publishing automatic?
 
@@ -50,6 +51,7 @@ Every publish so far, oldest first. Times are India time (IST).
 | 4 | 1 Jan 2027, 13:47 | The same code, [`fb92865`](https://github.com/harshksingh456-pixel/Dukaanai/commit/fb92865) | Copied from GitHub by a workaround | Live for under a minute |
 | 5 | 1 Jan 2027, 13:48 | Contact form sends by email, [`3d955ca`](https://github.com/harshksingh456-pixel/Dukaanai/commit/3d955ca) | Copied from GitHub by a workaround | Live, later replaced |
 | 6 | 1 Jan 2027, 14:00 | Test after Vercel got GitHub access, [`56be7a0`](https://github.com/harshksingh456-pixel/Dukaanai/commit/56be7a0) | GitHub | Worked as a private test, never public |
-| 7 | 1 Jan 2027, 14:00 | README note, [`d3b2550`](https://github.com/harshksingh456-pixel/Dukaanai/commit/d3b2550) | GitHub | Live |
+| 7 | 1 Jan 2027, 14:00 | README note, [`d3b2550`](https://github.com/harshksingh456-pixel/Dukaanai/commit/d3b2550) | GitHub | Live, later replaced |
+| 8 | 1 Jan 2027, 22:40 | The old address forwards to dukaanai.live | GitHub | Live |
 
 Newer publishes are listed in [Vercel](https://vercel.com/celestial-engine/dukaanai/deployments) (owner only), and every code change is in the [commit history](https://github.com/harshksingh456-pixel/Dukaanai/commits/main).

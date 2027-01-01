@@ -6,7 +6,7 @@ This is the one page to open before you change the DukaanAI website. It links to
 
 | What | Where | Who can open it |
 | --- | --- | --- |
-| Live website | https://dukaanai-livid.vercel.app | Everyone |
+| Live website | https://dukaanai.live | Everyone |
 | Code | https://github.com/harshksingh456-pixel/Dukaanai | Everyone can read. Saving changes needs an invite. |
 | Edit in the browser | https://github.dev/harshksingh456-pixel/Dukaanai | Anyone signed in to GitHub |
 | Proposed changes | https://github.com/harshksingh456-pixel/Dukaanai/pulls | Everyone |
@@ -63,6 +63,7 @@ Small text fix? Open the file on GitHub, press the pencil, and choose
 | Moving pattern at the top | `js/kolam.js` |
 | Card pictures | `images/art-*.svg` |
 | Files kept off the live site | `.vercelignore` |
+| Forward from the old address | `vercel.json` |
 
 ## Check before you merge
 
