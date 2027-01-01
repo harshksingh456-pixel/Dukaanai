@@ -19,7 +19,7 @@ Download the repository and open `index.html` in a browser.
 
 Every text is written twice, in English (`class="en"`) and Hindi (`class="hi"`). Change both.
 
-To edit on GitHub, open the file, press the pencil icon, make the change and press **Commit changes**. Vercel then publishes it to the live site, usually within a minute.
+To edit on GitHub, open the file, press the pencil icon, make the change and press **Commit changes**. Once this repository is connected in the Vercel project (Settings, Git), each change goes live by itself.
 
 ## Pictures and fonts
 
