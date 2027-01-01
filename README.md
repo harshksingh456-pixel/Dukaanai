@@ -2,6 +2,8 @@
 
 The website for dukaanai.live. Plain HTML, CSS and JavaScript, so there is nothing to install or build.
 
+**Engineers: start with [ENGINEERS.md](ENGINEERS.md).** How publishing works, and its history, is in [PIPELINE.md](PIPELINE.md).
+
 ## See it on your computer
 
 Download the repository and open `index.html` in a browser.
